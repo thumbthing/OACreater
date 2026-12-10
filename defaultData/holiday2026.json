@@ -1,0 +1,26 @@
+{
+  "monthKey": ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"],
+  "FEB": [], 
+  "MAR": [], 
+  "APR": [], 
+  "MAY": [], 
+  "JUN": [], 
+  "JUL": [], 
+  "AUG": [], 
+  "SEP": {
+    "firstSunday": 6,
+    "extraHoliday": [24, 25, 26]
+  },  
+  "OCT": {
+    "firstSunday": 4,
+    "extraHoliday": []
+  }, 
+  "NOV": {
+    "firstSunday": 1,
+    "extraHoliday": []
+  }, 
+  "DEC": {
+    "firstSunday": 6,
+    "extraHoliday": []
+  }
+}

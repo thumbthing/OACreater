@@ -1,0 +1,78 @@
+{
+  "categoryKey": ["default", "frontText", "medication", "supportive", "extra"],
+  "category": {
+    "default": {
+      "sheetName": "A",
+      "amount": 298
+    },
+    "frontText": {
+      "sheetName": "Front 문구",
+      "codeAmount": 65,
+      "amount": 14
+    },
+    "medication": {
+      "sheetName": "약",
+      "codeKey": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"],
+      "A": {
+        "amount": 9
+      },
+      "B": {
+        "amount": 9
+      },
+      "C": {
+        "amount": 9
+      },
+      "D": {
+        "amount": 36
+      },
+      "E": {
+        "amount": 36
+      },
+      "F": {
+        "amount": 36
+      },
+      "G": {
+        "amount": 36
+      },
+      "H": {
+        "amount": 36
+      },
+      "I": {
+        "amount": 36
+      },
+      "J": {
+        "amount": 36
+      }
+    },
+    "supportive": {
+      "sheetName": "지지",
+      "codeKey": ["A", "B", "C", "D"],
+      "amount": 81
+    },
+    "extra": {
+      "sheetName": "추가 문구",
+      "codeKey": ["A", "B", "C", "D", "E", "F", "G"],
+      "A": {
+        "amount": 10
+      },
+      "B": {
+        "amount": 10
+      },
+      "C": {
+        "amount": 10
+      },
+      "D": {
+        "amount": 10
+      },
+      "E": {
+        "amount": 10
+      },
+      "F": {
+        "amount": 6
+      },
+      "G": {
+        "amount": 4
+      }
+    }
+  }
+}

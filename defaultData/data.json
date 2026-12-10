@@ -1,0 +1,48 @@
+{
+  "dirName": "c:\\Users\\com\\Desktop\\PSY\\JSControlledExcel",
+  "patient": {
+    "floorTwo": 54,
+    "floorThree": 58,
+    "floorFive": 52,
+    "floorSix": 53
+  },
+  "template": {
+    "categoryKey": ["observation", "reaction", "ward", "inconvenience", "maintenance", "action", "symptoms"],
+    "o": {
+      "count": 7,
+      "category": {
+        "observation": {
+          "id": 1,
+          "amount": 18
+        },
+        "reaction": {
+          "id": 2,
+          "amount": 16
+        },
+        "ward": {
+          "id": 3,
+          "amount": 24
+        },
+        "inconvenience": {
+          "id": 4,
+          "amount": 4
+        },
+        "maintenance": {
+          "id": 5,
+          "amount": 4
+        },
+        "action": {
+          "id": 6,
+          "amount": 8
+        },
+        "symptoms": {
+          "id": 7,
+          "amount": 56
+        }
+      }
+    },
+    "a": {
+      "count": 298
+    }
+  }
+}
